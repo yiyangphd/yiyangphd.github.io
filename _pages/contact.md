@@ -8,11 +8,11 @@ nav_order: 10
 
 ### Address
 
-Room G5753, 5/F\
+Room Y6518, 6/F\
 Yeung Kin Man Academic Building\
 Department of Biostatistics\
 City University of Hong Kong\
-83 Tat Chee Avenue, Kowloon Tong, Hong Kong
+83 Tat Chee Avenue, Kowloon, Hong Kong
 
 ### Email
 
